@@ -1,0 +1,53 @@
+﻿{% extends "base.html" %}
+{% block titulo %}Resultado{% endblock %}{% block h1 %}Resultado de la IA{% endblock %}
+{% block contenido %}
+<div class="two">
+  <div class="card"><img class="boleta" src="{{ url_for('uploads', nombre=doc.imagen) }}" alt="Documento original"></div>
+  <div class="card">
+    <h2>Datos extraídos <small class="muted">· {{ doc.motor }} · {{ '%.1f' % (doc.latencia or 0) }} s</small></h2>
+    {% if doc.estado == 'validado' %}
+      <p><b>{{ doc.proveedor }}</b> · N° {{ doc.numero }} · {{ doc.fecha }} · <span class="tag ok">Validado</span></p>
+      <table><tr><th>Producto</th><th>Cant.</th><th>Precio unit.</th><th>Confianza OCR</th></tr>
+      {% for l in lineas %}<tr><td>{{ l.producto }}</td><td>{{ l.cantidad }}</td><td>${{ '{:,}'.format(l.precio).replace(',', '.') }}</td>
+        <td>{{ (l.confianza * 100)|round|int ~ ' %' if l.confianza else '—' }}</td></tr>{% endfor %}</table>
+      <p class="muted">Campos corregidos por el usuario: {{ doc.corregidos }} de {{ doc.campos }} · tiempo total {{ '%.0f' % doc.segundos }} s</p>
+    {% else %}
+    <form method="post" id="val">
+      <div class="row">
+        <label>Proveedor<input name="proveedor" value="{{ datos.proveedor }}"></label>
+        <label>N° documento<input name="numero" value="{{ datos.numero }}"></label>
+        <label>Fecha<input name="fecha" value="{{ datos.fecha }}"></label>
+      </div>
+      <table id="t"><tr><th>Producto detectado</th><th>Cantidad</th><th>Precio unitario</th><th>Confianza</th><th></th></tr>
+      {% for it in datos['items'] %}{% set c = it.confianza or 0 %}
+        <tr class="{{ 'warn' if c < 0.9 }}">
+          <td><input name="producto" value="{{ it.producto }}"></td>
+          <td><input name="cantidad" type="number" min="0" value="{{ it.cantidad }}"></td>
+          <td><input name="precio" type="number" min="0" value="{{ it.precio }}"></td>
+          <td>{{ '⚠ ' if c < 0.9 }}{{ (c * 100)|round|int }} %</td>
+          <td><button type="button" class="x" onclick="this.closest('tr').remove();tot()">✕</button></td></tr>
+      {% endfor %}</table>
+      <button type="button" class="btn" onclick="add()">+ Agregar producto</button>
+      <p><b>Total extraído: <span id="total"></span></b> · Productos: <span id="n"></span>
+        {% if datos.total_boleta %} · Total impreso en la boleta: <b>${{ '{:,}'.format(datos.total_boleta).replace(',', '.') }}</b>{% endif %}</p>
+      <div class="flash" id="descuadre" hidden>⚠ El total extraído no coincide con el total de la boleta: probablemente falta un producto o hay un precio/cantidad mal leído.</div>
+      {% if datos['items']|selectattr('confianza', 'lt', 0.9)|list or not datos['items'] %}
+      <div class="flash">⚠ La IA detectó información que requiere revisión. Verifica los campos resaltados antes de guardar.</div>{% endif %}
+      <div class="row">
+        <button class="btn primary" name="accion" value="validar">✓ Validar y registrar inventario</button>
+        <button class="btn" name="accion" value="reescanear" formnovalidate>↻ Volver a escanear</button>
+      </div>
+      <p class="nota">La confianza proviene del modelo OCR por línea. La IA nunca actualiza el inventario sin tu validación.</p>
+    </form>
+    {% endif %}
+  </div>
+</div>
+<script>
+function tot(){ let s=0, n=0; document.querySelectorAll('#t tr').forEach(r=>{const i=r.querySelectorAll('input'); if(i.length){n++; s+=(+i[1].value)*(+i[2].value);}});
+  if (window.total) { total.textContent='$'+s.toLocaleString('es-CL'); window.n.textContent=n; }
+  const tb = {{ datos.total_boleta or 0 }}; if (window.descuadre) descuadre.hidden = !tb || tb === s; }
+function add(){ const r=document.querySelector('#t').insertRow(); r.innerHTML='<td><input name="producto"></td><td><input name="cantidad" type="number" min="0" value="1"></td><td><input name="precio" type="number" min="0" value="0"></td><td>manual</td><td><button type="button" class="x" onclick="this.closest(\'tr\').remove();tot()">✕</button></td>'; }
+document.addEventListener('input', tot); tot();
+</script>
+{% endblock %}
+

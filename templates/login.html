@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iniciar sesión · StockScan IA</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body class="login">
+<div class="card login-card">
+  <div class="logo big">▤ StockScan <b>IA</b></div>
+  <p class="muted">Digitalización inteligente de boletas y facturas para tu inventario</p>
+  {% for m in get_flashed_messages() %}<div class="flash">{{ m }}</div>{% endfor %}
+  <form method="post">
+    <label>Correo electrónico<input name="email" type="email" required autofocus></label>
+    <label>Contraseña<input name="password" type="password" required></label>
+    <button class="btn primary">Iniciar sesión</button>
+  </form>
+  <details><summary>Crear cuenta</summary>
+    <form method="post" action="{{ url_for('registro') }}">
+      <label>Correo<input name="email" type="email" required></label>
+      <label>Contraseña (mín. 8)<input name="password" type="password" minlength="8" required></label>
+      <button class="btn">Registrarme</button>
+    </form></details>
+  <p class="nota">🔒 Tus documentos se procesan localmente y solo con tu autorización.</p>
+</div>
+</body></html>

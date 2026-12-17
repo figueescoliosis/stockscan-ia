@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block titulo %}{% endblock %} · StockScan IA</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<aside class="side">
+  <div class="logo">▤ StockScan <b>IA</b></div>
+  {% set nav = [('escanear','Escanear documento','⇪'),('inventario','Inventario','▣'),('historial','Historial','↺'),('metricas','Métricas','▥')] %}
+  {% for ep, txt, ic in nav %}
+  <a href="{{ url_for(ep) }}" class="{{ 'on' if request.endpoint == ep }}"><span>{{ ic }}</span>{{ txt }}</a>
+  {% endfor %}
+</aside>
+<main>
+  <header class="top"><h1>{% block h1 %}{% endblock %}</h1>
+    <div class="user">● {{ session.email }} · <a href="{{ url_for('logout') }}">Salir</a></div></header>
+  {% for m in get_flashed_messages() %}<div class="flash">{{ m }}</div>{% endfor %}
+  {% block contenido %}{% endblock %}
+</main>
+</body>
+</html>

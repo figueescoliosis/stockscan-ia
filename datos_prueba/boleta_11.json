@@ -1,0 +1,32 @@
+{
+ "proveedor": "ALMACENES BIOBIO",
+ "numero": "00074370",
+ "fecha": "28/11/2026",
+ "items": [
+  {
+   "producto": "Sal 1 kg",
+   "cantidad": 17,
+   "precio": 450
+  },
+  {
+   "producto": "Jugo polvo",
+   "cantidad": 16,
+   "precio": 250
+  },
+  {
+   "producto": "Atun lata",
+   "cantidad": 21,
+   "precio": 1690
+  },
+  {
+   "producto": "Fideos 400 g",
+   "cantidad": 20,
+   "precio": 750
+  },
+  {
+   "producto": "Azucar 1 kg",
+   "cantidad": 6,
+   "precio": 1100
+  }
+ ]
+}

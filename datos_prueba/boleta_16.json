@@ -1,0 +1,32 @@
+{
+ "proveedor": "MAYORISTA DEL SUR",
+ "numero": "00062501",
+ "fecha": "16/11/2026",
+ "items": [
+  {
+   "producto": "Fideos 400 g",
+   "cantidad": 23,
+   "precio": 750
+  },
+  {
+   "producto": "Te 100 bolsas",
+   "cantidad": 9,
+   "precio": 2490
+  },
+  {
+   "producto": "Arroz 1 kg",
+   "cantidad": 8,
+   "precio": 1200
+  },
+  {
+   "producto": "Cafe 170 g",
+   "cantidad": 21,
+   "precio": 3990
+  },
+  {
+   "producto": "Porotos 1 kg",
+   "cantidad": 8,
+   "precio": 2290
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+﻿{% extends "base.html" %}
+{% block titulo %}Escanear{% endblock %}{% block h1 %}Escanear documento{% endblock %}
+{% block contenido %}
+<div class="card">
+  <form method="post" enctype="multipart/form-data" id="f">
+    <label class="drop" id="drop">
+      <input type="file" name="imagen" accept=".jpg,.jpeg,.png" required id="img">
+      <img id="prev" hidden alt="Vista previa">
+      <span id="txt">⇪ Arrastra o selecciona la foto de una boleta o factura (JPG/PNG)</span>
+    </label>
+    <div class="row">
+      <label>Motor de IA
+        <select name="motor">
+          <option value="reglas">OCR + reglas (recomendado: 96 %, ~2 s)</option>
+          <option value="llm">OCR + LLM local Qwen 3B (experimental: 43 %, ~25 s)</option>
+        </select></label>
+      <button class="btn primary" id="go">Analizar con IA</button>
+    </div>
+    <p class="muted" id="estado" hidden>Analizando documento con IA… <span class="spin"></span></p>
+  </form>
+  <p class="nota">Usa documentos ficticios o propios anonimizados: borra nombres, RUT personales y teléfonos antes de subirlos.
+    Si eliges el LLM y LM Studio no está activo, la app usa automáticamente OCR + reglas.</p>
+</div>
+<script>
+img.onchange = () => { const f = img.files[0]; if (!f) return; prev.src = URL.createObjectURL(f); prev.hidden = false; txt.textContent = f.name; };
+f.onsubmit = () => { estado.hidden = false; go.disabled = true; };
+</script>
+{% endblock %}
+
+

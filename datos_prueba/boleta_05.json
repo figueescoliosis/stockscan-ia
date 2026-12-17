@@ -1,0 +1,17 @@
+{
+ "proveedor": "FRUTAS Y ABARROTES LOS ANGELES",
+ "numero": "00034481",
+ "fecha": "24/11/2026",
+ "items": [
+  {
+   "producto": "Jugo polvo",
+   "cantidad": 8,
+   "precio": 250
+  },
+  {
+   "producto": "Te 100 bolsas",
+   "cantidad": 21,
+   "precio": 2490
+  }
+ ]
+}

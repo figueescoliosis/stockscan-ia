@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block titulo %}Inventario{% endblock %}{% block h1 %}Inventario{% endblock %}
+{% block contenido %}
+<div class="card">
+  <form class="row"><input name="q" value="{{ q }}" placeholder="Buscar productos…"><button class="btn">Buscar</button></form>
+  <table><tr><th>Producto</th><th>Stock</th><th>Último precio</th><th>Actualizado</th></tr>
+  {% for f in filas %}<tr><td>{{ f.producto }}</td><td>{{ f.stock }}</td><td>${{ '{:,}'.format(f.ultimo_precio).replace(',', '.') }}</td><td>{{ f.actualizado.replace('T', ' ') }}</td></tr>
+  {% else %}<tr><td colspan="4" class="muted">Sin productos todavía. <a href="{{ url_for('escanear') }}">Escanea tu primer documento</a>.</td></tr>{% endfor %}
+  </table>
+</div>
+{% endblock %}

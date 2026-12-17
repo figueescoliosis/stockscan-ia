@@ -1,0 +1,298 @@
+{
+ "fecha": "2026-12-17 19:11",
+ "motor": "OCR + LLM local (qwen2.5-3b-instruct)",
+ "boletas": 20,
+ "campos": 255,
+ "aciertos": 109,
+ "exactitud": 42.7,
+ "productos_inventados": 0,
+ "latencia_promedio_s": 25.16,
+ "detalle": [
+  {
+   "boleta": "boleta_01.png",
+   "aciertos": 10,
+   "campos": 15,
+   "fallos": [
+    "Aceite 1 L.cantidad: '1' ≠ '16'",
+    "Aceite 1 L.precio: '18' ≠ '1800'",
+    "Te 100 bolsas.precio: '249' ≠ '2490'",
+    "Galletas 120 g.precio: '69' ≠ '690'",
+    "Jugo polvo.precio: '25' ≠ '250'"
+   ]
+  },
+  {
+   "boleta": "boleta_02.png",
+   "aciertos": 2,
+   "campos": 12,
+   "fallos": [
+    "numero: 'oN 00013004' ≠ '00013004'",
+    "Lentejas 1 kg.producto: 'None' ≠ 'Lentejas 1 kg'",
+    "Lentejas 1 kg.cantidad: 'None' ≠ '10'",
+    "Lentejas 1 kg.precio: 'None' ≠ '2190'",
+    "Galletas 120 g.producto: 'None' ≠ 'Galletas 120 g'",
+    "Galletas 120 g.cantidad: 'None' ≠ '9'",
+    "Galletas 120 g.precio: 'None' ≠ '690'",
+    "Porotos 1 kg.producto: 'None' ≠ 'Porotos 1 kg'",
+    "Porotos 1 kg.cantidad: 'None' ≠ '20'",
+    "Porotos 1 kg.precio: 'None' ≠ '2290'"
+   ]
+  },
+  {
+   "boleta": "boleta_03.png",
+   "aciertos": 3,
+   "campos": 15,
+   "fallos": [
+    "numero: 'oN 00078678' ≠ '00078678'",
+    "Detergente 3 kg.producto: 'None' ≠ 'Detergente 3 kg'",
+    "Detergente 3 kg.cantidad: 'None' ≠ '19'",
+    "Detergente 3 kg.precio: 'None' ≠ '6990'",
+    "Atun lata.cantidad: '1' ≠ '3'",
+    "Atun lata.precio: '169' ≠ '1690'",
+    "Te 100 bolsas.producto: 'None' ≠ 'Te 100 bolsas'",
+    "Te 100 bolsas.cantidad: 'None' ≠ '20'",
+    "Te 100 bolsas.precio: 'None' ≠ '2490'",
+    "Porotos 1 kg.producto: 'None' ≠ 'Porotos 1 kg'",
+    "Porotos 1 kg.cantidad: 'None' ≠ '1'",
+    "Porotos 1 kg.precio: 'None' ≠ '2290'"
+   ]
+  },
+  {
+   "boleta": "boleta_04.png",
+   "aciertos": 2,
+   "campos": 18,
+   "fallos": [
+    "numero: 'oN 00040753' ≠ '00040753'",
+    "Te 100 bolsas.producto: 'None' ≠ 'Te 100 bolsas'",
+    "Te 100 bolsas.cantidad: 'None' ≠ '13'",
+    "Te 100 bolsas.precio: 'None' ≠ '2490'",
+    "Azucar 1 kg.producto: 'None' ≠ 'Azucar 1 kg'",
+    "Azucar 1 kg.cantidad: 'None' ≠ '18'",
+    "Azucar 1 kg.precio: 'None' ≠ '1100'",
+    "Aceite 1 L.producto: 'None' ≠ 'Aceite 1 L'",
+    "Aceite 1 L.cantidad: 'None' ≠ '10'",
+    "Aceite 1 L.precio: 'None' ≠ '1800'",
+    "Galletas 120 g.producto: 'None' ≠ 'Galletas 120 g'",
+    "Galletas 120 g.cantidad: 'None' ≠ '2'",
+    "Galletas 120 g.precio: 'None' ≠ '690'",
+    "Arroz 1 kg.producto: 'None' ≠ 'Arroz 1 kg'",
+    "Arroz 1 kg.cantidad: 'None' ≠ '8'",
+    "Arroz 1 kg.precio: 'None' ≠ '1200'"
+   ]
+  },
+  {
+   "boleta": "boleta_05.png",
+   "aciertos": 8,
+   "campos": 9,
+   "fallos": [
+    "numero: 'N° 00034481' ≠ '00034481'"
+   ]
+  },
+  {
+   "boleta": "boleta_06.png",
+   "aciertos": 2,
+   "campos": 9,
+   "fallos": [
+    "numero: 'oN 00011560' ≠ '00011560'",
+    "Arroz 1 kg.producto: 'None' ≠ 'Arroz 1 kg'",
+    "Arroz 1 kg.cantidad: 'None' ≠ '22'",
+    "Arroz 1 kg.precio: 'None' ≠ '1200'",
+    "Azucar 1 kg.producto: 'None' ≠ 'Azucar 1 kg'",
+    "Azucar 1 kg.cantidad: 'None' ≠ '19'",
+    "Azucar 1 kg.precio: 'None' ≠ '1100'"
+   ]
+  },
+  {
+   "boleta": "boleta_07.png",
+   "aciertos": 6,
+   "campos": 9,
+   "fallos": [
+    "numero: 'N° 00020772' ≠ '00020772'",
+    "Aceite 1 L.cantidad: '1' ≠ '18'",
+    "Aceite 1 L.precio: '18' ≠ '1800'"
+   ]
+  },
+  {
+   "boleta": "boleta_08.png",
+   "aciertos": 2,
+   "campos": 12,
+   "fallos": [
+    "numero: 'N° 00049550' ≠ '00049550'",
+    "Lentejas 1 kg.producto: 'None' ≠ 'Lentejas 1 kg'",
+    "Lentejas 1 kg.cantidad: 'None' ≠ '5'",
+    "Lentejas 1 kg.precio: 'None' ≠ '2190'",
+    "Arroz 1 kg.producto: 'None' ≠ 'Arroz 1 kg'",
+    "Arroz 1 kg.cantidad: 'None' ≠ '8'",
+    "Arroz 1 kg.precio: 'None' ≠ '1200'",
+    "Aceite 1 L.producto: 'None' ≠ 'Aceite 1 L'",
+    "Aceite 1 L.cantidad: 'None' ≠ '17'",
+    "Aceite 1 L.precio: 'None' ≠ '1800'"
+   ]
+  },
+  {
+   "boleta": "boleta_09.png",
+   "aciertos": 5,
+   "campos": 12,
+   "fallos": [
+    "numero: 'N°00081375' ≠ '00081375'",
+    "Azucar 1 kg.producto: 'None' ≠ 'Azucar 1 kg'",
+    "Azucar 1 kg.cantidad: 'None' ≠ '1'",
+    "Azucar 1 kg.precio: 'None' ≠ '1100'",
+    "Porotos 1 kg.producto: 'None' ≠ 'Porotos 1 kg'",
+    "Porotos 1 kg.cantidad: 'None' ≠ '17'",
+    "Porotos 1 kg.precio: 'None' ≠ '2290'"
+   ]
+  },
+  {
+   "boleta": "boleta_10.png",
+   "aciertos": 6,
+   "campos": 9,
+   "fallos": [
+    "numero: 'N° 00005270' ≠ '00005270'",
+    "Fideos 400 g.cantidad: '1' ≠ '16'",
+    "Te 100 bolsas.cantidad: '1' ≠ '9'"
+   ]
+  },
+  {
+   "boleta": "boleta_11.png",
+   "aciertos": 12,
+   "campos": 18,
+   "fallos": [
+    "numero: 'N°00074370' ≠ '00074370'",
+    "Sal 1 kg.cantidad: '1' ≠ '17'",
+    "Jugo polvo.cantidad: '1' ≠ '16'",
+    "Atun lata.cantidad: '1' ≠ '21'",
+    "Fideos 400 g.cantidad: '1' ≠ '20'",
+    "Azucar 1 kg.cantidad: '1' ≠ '6'"
+   ]
+  },
+  {
+   "boleta": "boleta_12.png",
+   "aciertos": 2,
+   "campos": 15,
+   "fallos": [
+    "numero: 'N 00036257' ≠ '00036257'",
+    "Azucar 1 kg.producto: 'None' ≠ 'Azucar 1 kg'",
+    "Azucar 1 kg.cantidad: 'None' ≠ '16'",
+    "Azucar 1 kg.precio: 'None' ≠ '1100'",
+    "Cafe 170 g.producto: 'None' ≠ 'Cafe 170 g'",
+    "Cafe 170 g.cantidad: 'None' ≠ '9'",
+    "Cafe 170 g.precio: 'None' ≠ '3990'",
+    "Arroz 1 kg.producto: 'None' ≠ 'Arroz 1 kg'",
+    "Arroz 1 kg.cantidad: 'None' ≠ '21'",
+    "Arroz 1 kg.precio: 'None' ≠ '1200'",
+    "Leche 1 L.producto: 'None' ≠ 'Leche 1 L'",
+    "Leche 1 L.cantidad: 'None' ≠ '15'",
+    "Leche 1 L.precio: 'None' ≠ '1050'"
+   ]
+  },
+  {
+   "boleta": "boleta_13.png",
+   "aciertos": 2,
+   "campos": 12,
+   "fallos": [
+    "numero: 'N°00039110' ≠ '00039110'",
+    "Porotos 1 kg.producto: 'None' ≠ 'Porotos 1 kg'",
+    "Porotos 1 kg.cantidad: 'None' ≠ '5'",
+    "Porotos 1 kg.precio: 'None' ≠ '2290'",
+    "Fideos 400 g.producto: 'None' ≠ 'Fideos 400 g'",
+    "Fideos 400 g.cantidad: 'None' ≠ '8'",
+    "Fideos 400 g.precio: 'None' ≠ '750'",
+    "Detergente 3 kg.producto: 'None' ≠ 'Detergente 3 kg'",
+    "Detergente 3 kg.cantidad: 'None' ≠ '21'",
+    "Detergente 3 kg.precio: 'None' ≠ '6990'"
+   ]
+  },
+  {
+   "boleta": "boleta_14.png",
+   "aciertos": 2,
+   "campos": 12,
+   "fallos": [
+    "numero: 'N°00081724' ≠ '00081724'",
+    "Harina 1 kg.producto: 'None' ≠ 'Harina 1 kg'",
+    "Harina 1 kg.cantidad: 'None' ≠ '10'",
+    "Harina 1 kg.precio: 'None' ≠ '990'",
+    "Lentejas 1 kg.producto: 'None' ≠ 'Lentejas 1 kg'",
+    "Lentejas 1 kg.cantidad: 'None' ≠ '24'",
+    "Lentejas 1 kg.precio: 'None' ≠ '2190'",
+    "Detergente 3 kg.producto: 'None' ≠ 'Detergente 3 kg'",
+    "Detergente 3 kg.cantidad: 'None' ≠ '3'",
+    "Detergente 3 kg.precio: 'None' ≠ '6990'"
+   ]
+  },
+  {
+   "boleta": "boleta_15.png",
+   "aciertos": 2,
+   "campos": 9,
+   "fallos": [
+    "numero: 'oN 00002527' ≠ '00002527'",
+    "Azucar 1 kg.producto: 'None' ≠ 'Azucar 1 kg'",
+    "Azucar 1 kg.cantidad: 'None' ≠ '1'",
+    "Azucar 1 kg.precio: 'None' ≠ '1100'",
+    "Fideos 400 g.producto: 'None' ≠ 'Fideos 400 g'",
+    "Fideos 400 g.cantidad: 'None' ≠ '2'",
+    "Fideos 400 g.precio: 'None' ≠ '750'"
+   ]
+  },
+  {
+   "boleta": "boleta_16.png",
+   "aciertos": 16,
+   "campos": 18,
+   "fallos": [
+    "numero: 'N°00062501' ≠ '00062501'",
+    "Te 100 bolsas.cantidad: '6' ≠ '9'"
+   ]
+  },
+  {
+   "boleta": "boleta_17.png",
+   "aciertos": 8,
+   "campos": 15,
+   "fallos": [
+    "numero: 'oN 00055285' ≠ '00055285'",
+    "Harina 1 kg.precio: '66' ≠ '990'",
+    "Azucar 1 kg.producto: 'None' ≠ 'Azucar 1 kg'",
+    "Azucar 1 kg.cantidad: 'None' ≠ '18'",
+    "Azucar 1 kg.precio: 'None' ≠ '1100'",
+    "Galletas 120 g.precio: '69' ≠ '690'",
+    "Lentejas 1 kg.precio: '219' ≠ '2190'"
+   ]
+  },
+  {
+   "boleta": "boleta_18.png",
+   "aciertos": 10,
+   "campos": 15,
+   "fallos": [
+    "numero: 'N° 00017097' ≠ '00017097'",
+    "Fideos 400 g.cantidad: '1' ≠ '16'",
+    "Detergente 3 kg.cantidad: '1' ≠ '6'",
+    "Te 100 bolsas.cantidad: '1' ≠ '16'",
+    "Porotos 1 kg.cantidad: '1' ≠ '10'"
+   ]
+  },
+  {
+   "boleta": "boleta_19.png",
+   "aciertos": 2,
+   "campos": 12,
+   "fallos": [
+    "numero: 'N°00069218' ≠ '00069218'",
+    "Cafe 170 g.producto: 'None' ≠ 'Cafe 170 g'",
+    "Cafe 170 g.cantidad: 'None' ≠ '10'",
+    "Cafe 170 g.precio: 'None' ≠ '3990'",
+    "Leche 1 L.producto: 'None' ≠ 'Leche 1 L'",
+    "Leche 1 L.cantidad: 'None' ≠ '19'",
+    "Leche 1 L.precio: 'None' ≠ '1050'",
+    "Sal 1 kg.producto: 'None' ≠ 'Sal 1 kg'",
+    "Sal 1 kg.cantidad: 'None' ≠ '5'",
+    "Sal 1 kg.precio: 'None' ≠ '450'"
+   ]
+  },
+  {
+   "boleta": "boleta_20.png",
+   "aciertos": 7,
+   "campos": 9,
+   "fallos": [
+    "numero: 'oN 00035056' ≠ '00035056'",
+    "Leche 1 L.cantidad: '1' ≠ '6'"
+   ]
+  }
+ ]
+}

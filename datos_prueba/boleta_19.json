@@ -1,0 +1,22 @@
+{
+ "proveedor": "DISTRIBUIDORA CENTRAL",
+ "numero": "00069218",
+ "fecha": "04/12/2026",
+ "items": [
+  {
+   "producto": "Cafe 170 g",
+   "cantidad": 10,
+   "precio": 3990
+  },
+  {
+   "producto": "Leche 1 L",
+   "cantidad": 19,
+   "precio": 1050
+  },
+  {
+   "producto": "Sal 1 kg",
+   "cantidad": 5,
+   "precio": 450
+  }
+ ]
+}

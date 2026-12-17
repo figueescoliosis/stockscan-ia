@@ -1,0 +1,27 @@
+{
+ "proveedor": "FRUTAS Y ABARROTES LOS ANGELES",
+ "numero": "00055285",
+ "fecha": "26/11/2026",
+ "items": [
+  {
+   "producto": "Harina 1 kg",
+   "cantidad": 23,
+   "precio": 990
+  },
+  {
+   "producto": "Azucar 1 kg",
+   "cantidad": 18,
+   "precio": 1100
+  },
+  {
+   "producto": "Galletas 120 g",
+   "cantidad": 22,
+   "precio": 690
+  },
+  {
+   "producto": "Lentejas 1 kg",
+   "cantidad": 9,
+   "precio": 2190
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "proveedor": "COMERCIAL ABC SPA",
+ "numero": "00049550",
+ "fecha": "13/10/2026",
+ "items": [
+  {
+   "producto": "Lentejas 1 kg",
+   "cantidad": 5,
+   "precio": 2190
+  },
+  {
+   "producto": "Arroz 1 kg",
+   "cantidad": 8,
+   "precio": 1200
+  },
+  {
+   "producto": "Aceite 1 L",
+   "cantidad": 17,
+   "precio": 1800
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "proveedor": "DISTRIBUIDORA CENTRAL",
+ "numero": "00081724",
+ "fecha": "23/12/2026",
+ "items": [
+  {
+   "producto": "Harina 1 kg",
+   "cantidad": 10,
+   "precio": 990
+  },
+  {
+   "producto": "Lentejas 1 kg",
+   "cantidad": 24,
+   "precio": 2190
+  },
+  {
+   "producto": "Detergente 3 kg",
+   "cantidad": 3,
+   "precio": 6990
+  }
+ ]
+}

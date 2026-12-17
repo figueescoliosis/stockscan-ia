@@ -1,0 +1,22 @@
+{
+ "proveedor": "DISTRIBUIDORA CENTRAL",
+ "numero": "00013004",
+ "fecha": "03/11/2026",
+ "items": [
+  {
+   "producto": "Lentejas 1 kg",
+   "cantidad": 10,
+   "precio": 2190
+  },
+  {
+   "producto": "Galletas 120 g",
+   "cantidad": 9,
+   "precio": 690
+  },
+  {
+   "producto": "Porotos 1 kg",
+   "cantidad": 20,
+   "precio": 2290
+  }
+ ]
+}

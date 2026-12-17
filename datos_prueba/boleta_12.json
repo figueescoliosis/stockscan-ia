@@ -1,0 +1,27 @@
+{
+ "proveedor": "ALMACENES BIOBIO",
+ "numero": "00036257",
+ "fecha": "22/12/2026",
+ "items": [
+  {
+   "producto": "Azucar 1 kg",
+   "cantidad": 16,
+   "precio": 1100
+  },
+  {
+   "producto": "Cafe 170 g",
+   "cantidad": 9,
+   "precio": 3990
+  },
+  {
+   "producto": "Arroz 1 kg",
+   "cantidad": 21,
+   "precio": 1200
+  },
+  {
+   "producto": "Leche 1 L",
+   "cantidad": 15,
+   "precio": 1050
+  }
+ ]
+}

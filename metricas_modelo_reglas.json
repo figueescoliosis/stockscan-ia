@@ -1,0 +1,145 @@
+{
+ "fecha": "2026-12-17 19:12",
+ "motor": "OCR + reglas",
+ "boletas": 20,
+ "campos": 255,
+ "aciertos": 245,
+ "exactitud": 96.1,
+ "productos_inventados": 0,
+ "latencia_promedio_s": 2.61,
+ "detalle": [
+  {
+   "boleta": "boleta_01.png",
+   "aciertos": 15,
+   "campos": 15,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_02.png",
+   "aciertos": 12,
+   "campos": 12,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_03.png",
+   "aciertos": 15,
+   "campos": 15,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_04.png",
+   "aciertos": 18,
+   "campos": 18,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_05.png",
+   "aciertos": 9,
+   "campos": 9,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_06.png",
+   "aciertos": 9,
+   "campos": 9,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_07.png",
+   "aciertos": 9,
+   "campos": 9,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_08.png",
+   "aciertos": 12,
+   "campos": 12,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_09.png",
+   "aciertos": 12,
+   "campos": 12,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_10.png",
+   "aciertos": 9,
+   "campos": 9,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_11.png",
+   "aciertos": 18,
+   "campos": 18,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_12.png",
+   "aciertos": 15,
+   "campos": 15,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_13.png",
+   "aciertos": 12,
+   "campos": 12,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_14.png",
+   "aciertos": 9,
+   "campos": 12,
+   "fallos": [
+    "Harina 1 kg.producto: 'None' ≠ 'Harina 1 kg'",
+    "Harina 1 kg.cantidad: 'None' ≠ '10'",
+    "Harina 1 kg.precio: 'None' ≠ '990'"
+   ]
+  },
+  {
+   "boleta": "boleta_15.png",
+   "aciertos": 9,
+   "campos": 9,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_16.png",
+   "aciertos": 17,
+   "campos": 18,
+   "fallos": [
+    "Te 100 bolsas.cantidad: '6' ≠ '9'"
+   ]
+  },
+  {
+   "boleta": "boleta_17.png",
+   "aciertos": 9,
+   "campos": 15,
+   "fallos": [
+    "Harina 1 kg.producto: 'None' ≠ 'Harina 1 kg'",
+    "Harina 1 kg.cantidad: 'None' ≠ '23'",
+    "Harina 1 kg.precio: 'None' ≠ '990'",
+    "Azucar 1 kg.producto: 'None' ≠ 'Azucar 1 kg'",
+    "Azucar 1 kg.cantidad: 'None' ≠ '18'",
+    "Azucar 1 kg.precio: 'None' ≠ '1100'"
+   ]
+  },
+  {
+   "boleta": "boleta_18.png",
+   "aciertos": 15,
+   "campos": 15,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_19.png",
+   "aciertos": 12,
+   "campos": 12,
+   "fallos": []
+  },
+  {
+   "boleta": "boleta_20.png",
+   "aciertos": 9,
+   "campos": 9,
+   "fallos": []
+  }
+ ]
+}

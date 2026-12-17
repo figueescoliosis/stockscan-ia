@@ -1,0 +1,17 @@
+{
+ "proveedor": "COMERCIAL ABC SPA",
+ "numero": "00002527",
+ "fecha": "17/12/2026",
+ "items": [
+  {
+   "producto": "Azucar 1 kg",
+   "cantidad": 1,
+   "precio": 1100
+  },
+  {
+   "producto": "Fideos 400 g",
+   "cantidad": 2,
+   "precio": 750
+  }
+ ]
+}

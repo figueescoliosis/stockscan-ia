@@ -1,0 +1,32 @@
+{
+ "proveedor": "COMERCIAL ABC SPA",
+ "numero": "00040753",
+ "fecha": "04/12/2026",
+ "items": [
+  {
+   "producto": "Te 100 bolsas",
+   "cantidad": 13,
+   "precio": 2490
+  },
+  {
+   "producto": "Azucar 1 kg",
+   "cantidad": 18,
+   "precio": 1100
+  },
+  {
+   "producto": "Aceite 1 L",
+   "cantidad": 10,
+   "precio": 1800
+  },
+  {
+   "producto": "Galletas 120 g",
+   "cantidad": 2,
+   "precio": 690
+  },
+  {
+   "producto": "Arroz 1 kg",
+   "cantidad": 8,
+   "precio": 1200
+  }
+ ]
+}

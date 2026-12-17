@@ -1,0 +1,27 @@
+{
+ "proveedor": "COMERCIAL ABC SPA",
+ "numero": "00075606",
+ "fecha": "28/10/2026",
+ "items": [
+  {
+   "producto": "Aceite 1 L",
+   "cantidad": 16,
+   "precio": 1800
+  },
+  {
+   "producto": "Te 100 bolsas",
+   "cantidad": 21,
+   "precio": 2490
+  },
+  {
+   "producto": "Galletas 120 g",
+   "cantidad": 13,
+   "precio": 690
+  },
+  {
+   "producto": "Jugo polvo",
+   "cantidad": 7,
+   "precio": 250
+  }
+ ]
+}

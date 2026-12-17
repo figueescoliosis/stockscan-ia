@@ -1,0 +1,22 @@
+{
+ "proveedor": "ALMACENES BIOBIO",
+ "numero": "00081375",
+ "fecha": "12/11/2026",
+ "items": [
+  {
+   "producto": "Azucar 1 kg",
+   "cantidad": 1,
+   "precio": 1100
+  },
+  {
+   "producto": "Jugo polvo",
+   "cantidad": 11,
+   "precio": 250
+  },
+  {
+   "producto": "Porotos 1 kg",
+   "cantidad": 17,
+   "precio": 2290
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "proveedor": "FRUTAS Y ABARROTES LOS ANGELES",
+ "numero": "00005270",
+ "fecha": "14/11/2026",
+ "items": [
+  {
+   "producto": "Fideos 400 g",
+   "cantidad": 16,
+   "precio": 750
+  },
+  {
+   "producto": "Te 100 bolsas",
+   "cantidad": 9,
+   "precio": 2490
+  }
+ ]
+}

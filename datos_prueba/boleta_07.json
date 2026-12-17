@@ -1,0 +1,17 @@
+{
+ "proveedor": "MAYORISTA DEL SUR",
+ "numero": "00020772",
+ "fecha": "13/12/2026",
+ "items": [
+  {
+   "producto": "Aceite 1 L",
+   "cantidad": 18,
+   "precio": 1800
+  },
+  {
+   "producto": "Jugo polvo",
+   "cantidad": 4,
+   "precio": 250
+  }
+ ]
+}

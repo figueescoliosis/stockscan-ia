@@ -1,0 +1,17 @@
+{
+ "proveedor": "COMERCIAL ABC SPA",
+ "numero": "00035056",
+ "fecha": "22/12/2026",
+ "items": [
+  {
+   "producto": "Jugo polvo",
+   "cantidad": 19,
+   "precio": 250
+  },
+  {
+   "producto": "Leche 1 L",
+   "cantidad": 6,
+   "precio": 1050
+  }
+ ]
+}

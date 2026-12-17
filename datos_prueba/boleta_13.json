@@ -1,0 +1,22 @@
+{
+ "proveedor": "MAYORISTA DEL SUR",
+ "numero": "00039110",
+ "fecha": "22/12/2026",
+ "items": [
+  {
+   "producto": "Porotos 1 kg",
+   "cantidad": 5,
+   "precio": 2290
+  },
+  {
+   "producto": "Fideos 400 g",
+   "cantidad": 8,
+   "precio": 750
+  },
+  {
+   "producto": "Detergente 3 kg",
+   "cantidad": 21,
+   "precio": 6990
+  }
+ ]
+}

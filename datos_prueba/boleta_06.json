@@ -1,0 +1,17 @@
+{
+ "proveedor": "FRUTAS Y ABARROTES LOS ANGELES",
+ "numero": "00011560",
+ "fecha": "16/11/2026",
+ "items": [
+  {
+   "producto": "Arroz 1 kg",
+   "cantidad": 22,
+   "precio": 1200
+  },
+  {
+   "producto": "Azucar 1 kg",
+   "cantidad": 19,
+   "precio": 1100
+  }
+ ]
+}

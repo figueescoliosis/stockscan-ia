@@ -1,0 +1,27 @@
+{
+ "proveedor": "COMERCIAL ABC SPA",
+ "numero": "00017097",
+ "fecha": "22/11/2026",
+ "items": [
+  {
+   "producto": "Fideos 400 g",
+   "cantidad": 16,
+   "precio": 750
+  },
+  {
+   "producto": "Detergente 3 kg",
+   "cantidad": 6,
+   "precio": 6990
+  },
+  {
+   "producto": "Te 100 bolsas",
+   "cantidad": 16,
+   "precio": 2490
+  },
+  {
+   "producto": "Porotos 1 kg",
+   "cantidad": 10,
+   "precio": 2290
+  }
+ ]
+}

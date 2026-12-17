@@ -1,0 +1,27 @@
+{
+ "proveedor": "COMERCIAL ABC SPA",
+ "numero": "00078678",
+ "fecha": "18/10/2026",
+ "items": [
+  {
+   "producto": "Detergente 3 kg",
+   "cantidad": 19,
+   "precio": 6990
+  },
+  {
+   "producto": "Atun lata",
+   "cantidad": 3,
+   "precio": 1690
+  },
+  {
+   "producto": "Te 100 bolsas",
+   "cantidad": 20,
+   "precio": 2490
+  },
+  {
+   "producto": "Porotos 1 kg",
+   "cantidad": 1,
+   "precio": 2290
+  }
+ ]
+}
