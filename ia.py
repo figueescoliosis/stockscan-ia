@@ -33,7 +33,7 @@ def ocr(path):
         cur.append(ln)
     if cur:
         rows.append(cur)
-    rows = [sorted(r, key=lambda l: l[3]) for r in rows]  # izquierda → derecha
+    rows = [sorted(r, key=lambda l: l[3]) for r in rows]  # de izquierda a derecha
     return [(" ".join(l[0] for l in r), min(l[1] for l in r)) for r in rows]
 
 
@@ -71,14 +71,14 @@ def por_llm(rows):
 
 
 def extraer(path, usar_llm=True):
-    """Imagen → datos estructurados. Devuelve (datos, motor_usado)."""
+    """Recibe la imagen y devuelve los datos estructurados. Devuelve (datos, motor_usado)."""
     rows = ocr(path)
     datos, motor = None, "OCR + reglas"
     if usar_llm:
         try:
             datos, motor = por_llm(rows), "OCR + LLM local (" + LM_MODEL + ")"
         except Exception:
-            pass  # LM Studio apagado o respuesta inválida → plan B
+            pass  # LM Studio apagado o respuesta inválida, se usan las reglas
     datos = datos or por_reglas(rows)
     # total impreso en la boleta: permite verificar si falta o sobra algún producto
     datos["total_boleta"] = next((_num(m.group(1)) for t, _ in rows if (m := re.search(r"TOTAL\D*([\d\.]{3,})", t, re.I))), None)

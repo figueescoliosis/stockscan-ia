@@ -30,5 +30,5 @@
   </div>
 </div>
 {% set ok = m.docs and m.min_ia <= m.meta %}
-<div class="meta {{ 'ok' if ok }}">{{ '✓' if ok else '…' }} Meta: {{ m.meta }} minuto por documento — {{ 'Cumplida' if ok else 'En progreso' }}</div>
+<div class="meta {{ 'ok' if ok }}">{{ '✓' if ok else '…' }} Meta: {{ m.meta }} minuto por documento: {{ 'Cumplida' if ok else 'En progreso' }}</div>
 {% endblock %}

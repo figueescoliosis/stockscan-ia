@@ -1,34 +1,40 @@
-# Plan de ciclo de vida del modelo — StockScan IA
+# Plan de ciclo de vida del modelo, StockScan IA
 
-**1. Versionado de modelo y datos**
-- **Código y reglas de extracción:** Git, con una etiqueta por versión (`v1.0-reglas`, `v1.1-llm`…). Cada documento guarda en la base el motor que lo procesó (columna `motor`), así se puede rastrear qué versión extrajo cada dato.
-- **Modelos:** versiones fijadas en `requirements.txt` (`rapidocr-onnxruntime==1.4.4`, con sus modelos PP-OCR ONNX) y el identificador del LLM en `LM_STUDIO_MODEL`. Un modelo nuevo entra solo si mejora la métrica en `evaluar.py`.
-- **Datos:** el conjunto de prueba (`datos_prueba/`, imagen + JSON de referencia) se versiona en Git. Las correcciones que hacen los usuarios (diferencia entre `ia_json` y lo validado) forman el dataset de mejora; se exportan anonimizadas y con fecha (`dataset_AAAA-MM`).
+## 1. Versionado de modelo y datos
 
-**2. Qué se monitorea**
-| Indicador | Fuente | Umbral de alerta |
+- Código y reglas de extracción: se guardan en Git con una etiqueta por versión (por ejemplo `v1.0-reglas`, `v1.1-llm`). Cada documento guarda en la base el motor que lo procesó (columna `motor`), para saber qué versión extrajo cada dato.
+- Modelos: las versiones quedan fijas en `requirements.txt` (`rapidocr-onnxruntime==1.4.4`, que incluye los modelos PP-OCR en ONNX) y el nombre del LLM en `LM_STUDIO_MODEL`. Un modelo nuevo solo se usa si mejora el resultado de `evaluar.py`.
+- Datos: las boletas de prueba (`datos_prueba/`, imagen y JSON con la respuesta correcta) también se guardan en Git. Las correcciones de los usuarios (diferencia entre `ia_json` y lo validado) sirven para mejorar el modelo; se exportan sin datos personales y con fecha (`dataset_AAAA-MM`).
+
+## 2. Qué se monitorea
+
+| Indicador | De dónde sale | Alerta si |
 |---|---|---|
-| % de campos corregidos por el usuario | `documentos.corregidos / campos` | > 10 % mensual |
-| Exactitud en el conjunto de prueba | `evaluar.py` (cada versión) | < 90 % |
-| Latencia de la IA | `documentos.latencia` | > 5 s promedio |
-| Líneas con confianza OCR < 90 % | `lineas.confianza` | tendencia al alza |
-| Tiempo por documento contra la meta | panel de métricas | > 1 min |
-| Duplicados detectados y errores de extracción | historial y logs | revisión semanal |
+| Porcentaje de campos corregidos por el usuario | `documentos.corregidos / campos` | supera 10 % en el mes |
+| Exactitud con las boletas de prueba | `evaluar.py` en cada versión | baja de 90 % |
+| Latencia de la IA | `documentos.latencia` | promedio sobre 5 s |
+| Líneas con confianza OCR menor a 90 % | `lineas.confianza` | van en aumento |
+| Tiempo por documento | panel de métricas | más de 1 min |
+| Duplicados y errores de extracción | historial y logs | se revisan cada semana |
 
-**3. Cuándo se re-entrena o ajusta**
-- **Por desempeño:** si el % de corrección supera 10 % durante un mes, o la exactitud de prueba baja de 90 %.
-- **Por cambio de datos (drift):** aparece un proveedor o formato nuevo que las reglas no cubren (muchas líneas sin productos detectados).
-- **Periódico:** revisión trimestral con las correcciones acumuladas.
-- **Cómo:** primero se ajustan las reglas o el prompt (barato). Si no basta, se hace *fine-tuning* del reconocedor OCR o se cambia a un LLM multimodal más grande. La nueva versión se compara con `evaluar.py` contra la actual y solo se publica si mejora (despliegue con vuelta atrás: se conserva la etiqueta anterior).
+## 3. Cuándo se re-entrena o ajusta
 
-**4. Despliegue**
-Hoy corre en local (Flask + SQLite, OCR y LLM en el equipo, sin enviar datos a terceros). En producción: contenedor Docker en un VPS con HTTPS, `SECRET_KEY` propia, PostgreSQL y respaldo diario. Las pruebas automáticas (`test_app.py` y `evaluar.py`) corren en CI (GitHub Actions) antes de cada despliegue.
+- Si el porcentaje de corrección pasa de 10 % durante un mes o la exactitud de prueba baja de 90 %.
+- Si aparece un proveedor o formato nuevo que las reglas no reconocen (muchas líneas sin productos detectados).
+- Cada tres meses, con las correcciones juntadas en ese periodo.
 
-**5. Roles técnicos que sostienen la solución**
-- **Ingeniero de datos:** recolecta y anonimiza las correcciones y mantiene el dataset versionado.
-- **Ingeniero ML:** evalúa modelos, ajusta reglas y prompt, re-entrena y define los umbrales.
-- **DevOps / MLOps:** CI/CD, contenedores, monitoreo, alertas y respaldos.
-- **Desarrollador full-stack:** interfaz y flujo de validación.
-- **Responsable de negocio / producto:** prioriza formatos y proveedores y valida que se cumpla la meta de 1 min por documento.
+Primero se ajustan las reglas o el prompt, que es lo más barato. Si no alcanza, se re-entrena el reconocedor del OCR o se cambia a un LLM multimodal más grande. La versión nueva se compara con la actual usando `evaluar.py` y solo se publica si sale mejor. Se guarda la etiqueta anterior para poder volver atrás.
 
-En un equipo pequeño (2 personas) los roles se reparten: Benjamín (ML + datos) y Raphael (full-stack + DevOps).
+## 4. Despliegue
+
+Por ahora corre en local (Flask y SQLite, con el OCR y el LLM en el mismo equipo, sin mandar datos a terceros). Para producción la idea es un contenedor Docker en un VPS con HTTPS, `SECRET_KEY` propia, PostgreSQL y respaldo diario, y que `evaluar.py` se ejecute en GitHub Actions antes de cada despliegue.
+
+## 5. Roles técnicos
+
+- Ingeniero de datos: junta las correcciones, les quita los datos personales y mantiene el dataset versionado.
+- Ingeniero ML: evalúa modelos, ajusta reglas y prompt, re-entrena y define los umbrales.
+- DevOps / MLOps: CI/CD, contenedores, monitoreo, alertas y respaldos.
+- Desarrollador full-stack: interfaz y flujo de validación.
+- Responsable de negocio: decide qué formatos y proveedores priorizar y revisa que se cumpla la meta de 1 min por documento.
+
+Como somos dos, nos repartimos los roles: Benjamín se encarga de ML y datos, y Raphael de full-stack y DevOps.

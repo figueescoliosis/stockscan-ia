@@ -1,4 +1,4 @@
-﻿"""StockScan IA — MVP. Flask + SQLite. Ejecutar: python app.py  → http://127.0.0.1:5000"""
+﻿"""StockScan IA (MVP). Flask + SQLite. Se ejecuta con: python app.py y se abre http://127.0.0.1:5000"""
 import json
 import os
 import sqlite3
